@@ -1,0 +1,1 @@
+# isekai-job-diagnosis
